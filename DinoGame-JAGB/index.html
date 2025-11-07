@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dino Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-container">
+    <h1>Dino Game</h1>
+    <div id="game">
+      <div id="dino"></div>
+      <div id="obstacle"></div>
+      <div id="ground"></div>
+    </div>
+
+    <div class="hud">
+      <span id="score">Puntuación: 0</span>
+      <button id="restart" class="hidden">Reiniciar</button>
+    </div>
+
+    <p class="hint">Presiona ESPACIO o haz clic para saltar</p>
+  </div>
+
+  <audio id="jumpSound" src="recursos/jump.mp3"></audio>
+  <audio id="crashSound" src="recursos/game-over.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>

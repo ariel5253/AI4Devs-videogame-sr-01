@@ -1,0 +1,126 @@
+/* 🎮 Estilo general */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f7f7f7;
+  color: #222;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  flex-direction: column;
+}
+
+h1 {
+  color: #444;
+  margin-bottom: 10px;
+}
+
+/* 🕹️ Contenedor del juego */
+.game-container {
+  text-align: center;
+}
+
+#game {
+  position: relative;
+  width: 600px;
+  height: 200px;
+  background-color: #ffffff;
+  border: 2px solid #333;
+  overflow: hidden;
+  margin: 0 auto;
+  border-radius: 8px;
+}
+
+/* 🦖 Dino */
+#dino {
+  position: absolute;
+  bottom: 20px;
+  left: 50px;
+  width: 40px;
+  height: 40px;
+  background: #4caf50;
+  border: 2px solid #2e7d32;
+  border-radius: 6px;
+}
+
+/* 🌵 Obstáculo */
+#obstacle {
+  position: absolute;
+  bottom: 20px;
+  right: -40px;
+  width: 30px;
+  height: 50px;
+  background: #f44336;
+  border: 2px solid #c62828;
+  border-radius: 4px;
+}
+
+/* 🟫 Suelo */
+#ground {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 20px;
+  background: #bbb;
+}
+
+/* 🧾 HUD */
+.hud {
+  margin-top: 10px;
+}
+
+#score {
+  font-weight: bold;
+  font-size: 18px;
+  margin-right: 10px;
+}
+
+button {
+  padding: 6px 12px;
+  background: #2196f3;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1976d2;
+}
+
+.hidden {
+  display: none;
+}
+
+/* 💡 Texto auxiliar */
+.hint {
+  font-size: 14px;
+  color: #666;
+}
+
+/* ✨ Animaciones */
+/* ✨ Salto más largo y con leve desplazamiento horizontal */
+.jump {
+  animation: jump 0.8s cubic-bezier(0.25, 0.8, 0.3, 1);
+}
+
+@keyframes jump {
+  0% {
+    bottom: 20px;
+    transform: translateX(0);
+  }
+  35% {
+    bottom: 150px;          /* más alto */
+    transform: translateX(20px); /* leve desplazamiento hacia adelante */
+  }
+  65% {
+    bottom: 150px;
+    transform: translateX(35px); /* se mantiene volando un poco */
+  }
+  100% {
+    bottom: 20px;
+    transform: translateX(50px); /* aterriza un poco más adelante */
+  }
+}
